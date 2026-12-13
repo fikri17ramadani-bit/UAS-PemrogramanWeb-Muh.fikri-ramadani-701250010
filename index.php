@@ -150,6 +150,7 @@ $totalGaji = 0;
         </table>
     </div>
     <h5>Total gaji dibayarkan: <?= rupiah($totalGaji) ?></h5>
+    <p class="text-muted mt-4">Dibuat oleh Muh. Fikri Ramadani - 701250010</p>
 </div>
 </body>
 </html>
